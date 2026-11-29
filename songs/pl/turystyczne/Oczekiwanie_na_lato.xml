@@ -2,25 +2,24 @@
 <song xmlns="http://21wdh.staszic.waw.pl" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://21wdh.staszic.waw.pl https://spiewaj.com/song.xsd" title="Oczekiwanie na lato">
   <alias>Oczekiwanie</alias>
   <text_author type="band">Piotr Frankowicz</text_author>
-  <comment/>
   <composer>Piotr Frankowicz</composer>
   <artist type="solo">Grube Dudy</artist>
   <lyric>
     <block type="verse">
-      <row important_over="false"><ch a="d"/> Jest sroga <ch a="d7+"/>zima,</row>
-      <row important_over="false">a o <ch a="d7"/>lecie już myślę nieśmi<ch a="g"/>ało,</row>
-      <row important_over="false"><ch a="A"/> kiedy z wiatrem i zł<ch a="d"/>otą kulą słońca</row>
-      <row important_over="false"><ch a="g6"/> znów wyruszę na wł<ch a="A"/>óczęgę wspaniałą.</row>
-      <row important_over="false"><ch a="d"/> Gorące <ch a="d7+"/>lato,</row>
-      <row important_over="false">mała w<ch a="d7"/>ażka nad wodą szyb<ch a="g"/>uje,</row>
-      <row important_over="false"><ch a="A"/> senne żaby len<ch a="d"/>iwie drzemią w stawie,</row>
-      <row important_over="false"><ch a="g6"/> polny konik swe skrz<ch a="A"/>ypce szykuje.</row>
+      <row important_over="true"><ch a="d"/> Jest sroga <ch a="d7+"/>zima,</row>
+      <row important_over="true">a o <ch a="d7"/>lecie już myślę nieśmi<ch a="g"/>ało,</row>
+      <row important_over="true"><ch a="A"/> kiedy z wiatrem i zł<ch a="d"/>otą kulą słońca</row>
+      <row important_over="true"><ch a="g6"/> znów wyruszę na wł<ch a="A"/>óczęgę wspaniałą.</row>
+      <row important_over="true"><ch a="d"/> Gorące <ch a="d7+"/>lato,</row>
+      <row important_over="true">mała w<ch a="d7"/>ażka nad wodą szyb<ch a="g"/>uje,</row>
+      <row important_over="true"><ch a="A"/> senne żaby len<ch a="d"/>iwie drzemią w stawie,</row>
+      <row important_over="true"><ch a="g6"/> polny konik swe skrz<ch a="A"/>ypce szykuje.</row>
     </block>
     <block type="verse">
-      <row important_over="false"><ch a="d"/> Przy kom<ch a="g"/>inku ci<ch a="A"/>epły pł<ch a="d"/>omi<ch a="C"/>eń</row>
-      <row important_over="false"><ch a="F"/> ciągle l<ch a="g"/>ato prz<ch a="A"/>ypom<ch a="D7"/>ina,</row>
-      <row important_over="false">sp<ch a="g"/>ójrz za <ch a="A"/>okno, j<ch a="d"/>ak w zami<ch a="B"/>eci</row>
-      <row important_over="false">t<ch a="g"/>ańczy z mrozem<ch a="A"/> biała z<ch a="d"/>ima.</row>
+      <row important_over="true"><ch a="d"/> Przy kom<ch a="g"/>inku ci<ch a="A"/>epły pł<ch a="d"/>omi<ch a="C"/>eń</row>
+      <row important_over="true"><ch a="F"/> ciągle l<ch a="g"/>ato prz<ch a="A"/>ypom<ch a="D7"/>ina,</row>
+      <row important_over="true">sp<ch a="g"/>ójrz za <ch a="A"/>okno, j<ch a="d"/>ak w zami<ch a="B"/>eci</row>
+      <row important_over="true">t<ch a="g"/>ańczy z mrozem<ch a="A"/> biała z<ch a="d"/>ima.</row>
     </block>
     <block type="verse">
       <row important_over="false"><ch a="d"/> Zielone l<ch a="d7+"/>iście</row>
