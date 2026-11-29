@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<song xmlns="http://21wdh.staszic.waw.pl" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://21wdh.staszic.waw.pl https://spiewaj.com/song.xsd" title="Piosenka z niekończącej się drogi">
+  <text_author type="solo">Jerzy Filar</text_author>
+  <comment>Piosenka z repertuaru &quot;Naszej Basi Kochanej&quot;, lecz śpiewana kiedyś na koncertach przez WGB. Zresztą jest to jakoby druga wersja piosenki &quot;Dźwięk&quot;. 
+Tekst ten śpiewa się zupełnie z tą samą melodią</comment>
+  <artist type="band">Naszej Basia Kochana</artist>
+  <lyric>
+    <block type="other">
+      <row important_over="false" style="instr"> <ch a="C"/><ch a="C6"/><ch a="C7+"/><ch a="C6"/></row>
+    </block>
+    <block type="verse">
+      <row important_over="never">Niejeden marcowy stopniał śnieg <ch a="C"/><ch a="C6"/><ch a="C7+"/><ch a="C6"/></row>
+      <row important_over="never">urodzaj i susza wiedli spór <ch a="C"/><ch a="C6"/><ch a="C7+"/><ch a="C6"/></row>
+      <row important_over="never">gdy z domu ruszyłem sam <ch a="D9"/></row>
+      <row important_over="never">nie zliczysz tych wszystkich drzew <ch a="F7+"/></row>
+      <row important_over="never">z których spadłem <ch a="C"/></row>
+      <row important_over="false" style="instr"> <ch a="C6"/><ch a="C7+"/><ch a="C6"/><ch a="C"/><ch a="C6"/><ch a="C7+"/><ch a="C6"/></row>
+      <row important_over="never">Nie mogłem za długo nigdzie być</row>
+      <row important_over="never">choć tyle gościnnych stało drzwi</row>
+      <row important_over="never">już dusił się w szafie płaszcz</row>
+      <row important_over="never">już myśli kazały świt w drodze witać</row>
+    </block>
+    <block type="chorus">
+      <row important_over="false">Wierzyłem że zdobyć mogę świat <ch a="C6"/><ch a="h07"/><ch a="E7"/></row>
+      <row important_over="false">że rzucę go pod nogi <ch a="a7"/><ch a="D7"/></row>
+      <row important_over="false">mijałem ludzi jak domy o białych oknach <ch a="d7"/><ch a="f7"/><ch a="C"/><ch a="C6"/><ch a="C7+"/></row>
+      <row important_over="false">Wierzyłem że zdobyć mogę świat <ch a="C6"/><ch a="h07"/><ch a="E7"/></row>
+      <row important_over="false">cóż zostały zdarte buty <ch a="a7"/><ch a="D7"/></row>
+      <row important_over="false">i coraz to grubszy zeszyt zapisany <ch a="d7"/><ch a="f7"/><ch a="C"/></row>
+    </block>
+    <block type="verse">
+      <row important_over="never">Po drodze co wiodła nie od lat</row>
+      <row important_over="never">Przede mną byli ludzie i świat</row>
+      <row important_over="never">do których nie zbliżał czas</row>
+      <row important_over="never">w muzyce każdego dniam, w każdym słowie</row>
+      <row important_over="false">Raz w nocy wyśniłem dziwny sen</row>
+      <row important_over="false">że wracam choć idę wciąż przed siebie</row>
+      <row important_over="false">Ta myśl mi nie daje spać</row>
+      <row important_over="false">Wraca jak chleba smak niespodzianie</row>
+    </block>
+    <blocklink blocknb="3"/>
+  </lyric>
+  <keywords/>
+  <status>
+    <done/>
+    <verificators/>
+  </status>
+</song>
