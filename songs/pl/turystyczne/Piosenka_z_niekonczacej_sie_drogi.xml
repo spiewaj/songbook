@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<song xmlns="http://21wdh.staszic.waw.pl" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://21wdh.staszic.waw.pl https://spiewaj.com/song.xsd" title="Piosenka z niekończącej się drogi">
+  <text_author type="solo">Jerzy Filar</text_author>
+  <comment>Piosenka z repertuaru zespołu Nasza Basia Kochana, śpiewana dawniej na koncertach przez WGB. Druga wersja tekstowa piosenki „Dźwięk”, śpiewana na tę samą melodię.</comment>
+  <composer type="solo">Wacław Juszczyszyn</composer>
+  <artist type="band">Nasza Basia Kochana</artist>
+  <lyric>
+    <block type="other">
+      <row important_over="false" style="instr"><ch a="C"/><ch a="C6"/><ch a="C7+"/><ch a="C6"/></row>
+    </block>
+    <block type="verse">
+      <row important_over="never" sidechords="C C6 C7+ C6">Niejeden marcowy stopniał śnieg,</row>
+      <row important_over="never" sidechords="C C6 C7+ C6">urodzaj i susza wiedli spór,</row>
+      <row important_over="never" sidechords="D9">gdy z domu ruszyłem sam,</row>
+      <row important_over="never" sidechords="F7+">nie zliczysz tych wszystkich drzew,</row>
+      <row important_over="never" sidechords="C">z których spadłem.</row>
+      <row important_over="false" style="instr"><ch a="C6"/><ch a="C7+"/><ch a="C6"/><ch a="C"/><ch a="C6"/><ch a="C7+"/><ch a="C6"/></row>
+      <row important_over="never">Nie mogłem za długo nigdzie być,</row>
+      <row important_over="never">choć tyle gościnnych stało drzwi,</row>
+      <row important_over="never">już dusił się w szafie płaszcz,</row>
+      <row important_over="never">już myśli kazały świt w drodze witać.</row>
+    </block>
+    <block type="chorus">
+      <row important_over="never" sidechords="C6 h07 E7">Wierzyłem, że zdobyć mogę świat,</row>
+      <row important_over="never" sidechords="a7 D7">że rzucę go pod nogi,</row>
+      <row important_over="never" sidechords="d7 f7 C C6 C7+">mijałem ludzi jak domy o białych oknach.</row>
+      <row important_over="never" sidechords="C6 h07 E7">Wierzyłem, że zdobyć mogę świat,</row>
+      <row important_over="never" sidechords="a7 D7">cóż, zostały zdarte buty</row>
+      <row important_over="never" sidechords="d7 f7 C">i coraz to grubszy zeszyt zapisany.</row>
+    </block>
+    <block type="verse">
+      <row important_over="never">Po drodze, co wiodła nie od lat,</row>
+      <row important_over="never">przede mną byli ludzie i świat,</row>
+      <row important_over="never">do których nie zbliżał czas</row>
+      <row important_over="never">w muzyce każdego dnia, w każdym słowie.</row>
+      <row important_over="never">Raz w nocy wyśniłem dziwny sen,</row>
+      <row important_over="never">że wracam, choć idę wciąż przed siebie.</row>
+      <row important_over="never">Ta myśl mi nie daje spać,</row>
+      <row important_over="never">wraca jak chleba smak niespodzianie.</row>
+    </block>
+    <blocklink blocknb="3"/>
+  </lyric>
+  <keywords/>
+  <genre>Piosenka turystyczna</genre>
+  <status>
+    <done>
+      <text/>
+      <authors/>
+      <chords>chords</chords>
+    </done>
+    <verificators>
+      <verificator>https://spiewnik.wywrota.pl/</verificator>
+    </verificators>
+    <to_do>Zweryfikować dokładne rozmieszczenie akordów nad sylabami (obecnie zapisane jako sidechords).</to_do>
+  </status>
+</song>
