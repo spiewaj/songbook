@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<song xmlns="http://21wdh.staszic.waw.pl" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://21wdh.staszic.waw.pl https://spiewaj.com/song.xsd" title="Jajecznica">
+  <text_author type="solo">Beata Koptas</text_author>
+  <composer type="solo">Robert „Buba” Piekarski</composer>
+  <artist type="band">Pod Strzechą</artist>
+  <lyric>
+    <block type="verse">
+      <row important_over="never" sidechords="G">Znowu mnie wita twoje „dzień dobry”,</row>
+      <row important_over="never" sidechords="h7 E7">Znowu twój ciepły głos od rana,</row>
+      <row important_over="never" sidechords="a">Z kąta wychodzi ranek zaspany,</row>
+      <row important_over="never" sidechords="D">Szary i mglisty od świtania.</row>
+      <row important_over="never" sidechords="G">Czas ulatuje gdzieś w nieskończoność,</row>
+      <row important_over="never" sidechords="h7 E7">Dla niego postój ciągle nie w modzie,</row>
+      <row important_over="never" sidechords="a">Za ścianą cisza jak nigdy dotąd,</row>
+      <row important_over="never" sidechords="G">Chciałbym skraść ją jak zwykły złodziej.</row>
+    </block>
+    <block type="chorus">
+      <row important_over="never" sidechords="e">Trudno uwierzyć, że nie jest najlepiej,</row>
+      <row important_over="never" sidechords="C">W kieszeni ciągle pieniędzy mało,</row>
+      <row important_over="never" sidechords="G D">Już nie chcę myśleć, że z pracy wylecę,</row>
+      <row important_over="never" sidechords="a7 D">Na kredyt czwartą jajecznicę</row>
+      <row important_over="never" sidechords="A7 D G7">Smażąc.</row>
+    </block>
+    <block type="verse">
+      <row important_over="never" sidechords="G">Późnym wieczorem, gdy siądę zmęczona,</row>
+      <row important_over="never" sidechords="h7 E7">Miniony dzień jak zły film powraca,</row>
+      <row important_over="never" sidechords="a">W niepamięć idą wszelkie nadzieje,</row>
+      <row important_over="never" sidechords="D">Zabrakło im paru mądrych zasad.</row>
+      <row important_over="never" sidechords="G">I tylko czekam, jak w śnie głębokim,</row>
+      <row important_over="never" sidechords="h7 E7">Marzenie chcę zamienić w pewność,</row>
+      <row important_over="never" sidechords="a">Nie będę żyć w parterze ubogim,</row>
+      <row important_over="never" sidechords="G">Chciałabym wyżej choć o jedno piętro.</row>
+    </block>
+  </lyric>
+  <keywords/>
+  <genre>Piosenka turystyczna</genre>
+  <status>
+    <done>
+      <text/>
+      <authors/>
+      <chords>chords</chords>
+    </done>
+    <verificators>
+      <verificator>https://spiewnik.wywrota.pl/</verificator>
+    </verificators>
+    <to_do>Zweryfikować dokładne rozmieszczenie akordów nad sylabami (obecnie zapisane jako sidechords).</to_do>
+  </status>
+</song>
