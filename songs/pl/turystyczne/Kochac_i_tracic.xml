@@ -5,26 +5,33 @@
   <artist type="band">Małżeństwo z Rozsądku</artist>
   <lyric>
     <block type="verse">
-      <row important_over="false">k<ch a="a"/>oc<ch a="h-"/>hać i tracić</row>
-      <row important_over="false">p<ch a="a"/>ra<ch a="G"/>gnąć i żałować</row>
-      <row important_over="false">k<ch a="C"/>rz<ch a="G"/>yczeć tęsknocie precz</row>
-      <row important_over="false">i<ch a="a"/> b<ch a="e"/>ła<ch a="a"/>gać prowadź</row>
-      <row important_over="false">padać boleśnie</row>
-      <row important_over="false">i znów się podnosić</row>
-      <row important_over="false">oto jest życie</row>
-      <row important_over="false">nic a jednak dosyć</row>
+      <row important_over="true"><ch a="a"/>Kochać i <ch a="h-"/>tracić,</row>
+      <row important_over="true"><ch a="a"/>pragnąć i <ch a="G"/>żałować,</row>
+      <row important_over="true"><ch a="C"/>krzyczeć tęsk<ch a="G"/>nocie „precz!”</row>
+      <row important_over="true"><ch a="a"/>i <ch a="e"/>błagać: <ch a="a"/>„prowadź!”</row>
+      <row important_over="never">Padać boleśnie</row>
+      <row important_over="never">i znów się podnosić,</row>
+      <row important_over="never">oto jest życie:</row>
+      <row important_over="never">nic, a jednak dosyć.</row>
     </block>
     <block type="verse">
-      <row important_over="false">z<ch a="a"/>bi<ch a="h-"/>ega<ch a="a"/>ć za jednym klejnotem pustynie</row>
-      <row important_over="false">i<ch a="a"/>ść<ch a="h-"/> w <ch a="a"/>toń z perłą o cudu urodzie</row>
-      <row important_over="false">a<ch a="F"/>żeby po nas zostały jedynie</row>
-      <row important_over="false">ś<ch a="d"/>la<ch a="F0"/>dy na piasku i kręgi na wodzie</row>
+      <row important_over="true"><ch a="a"/>Zbiegać za <ch a="h-"/>jednym klej<ch a="a"/>notem pustynie,</row>
+      <row important_over="false"><ch a="a"/>iść w <ch a="h-"/>toń za <ch a="a"/>perłą o cudu urodzie,</row>
+      <row important_over="true"><ch a="F"/>ażeby po nas zostały jedynie</row>
+      <row important_over="true"><ch a="d"/>ślady na <ch a="F0"/>piasku i kręgi na wodzie.</row>
     </block>
     <blocklink blocknb="1"/>
   </lyric>
   <keywords/>
+  <genre>Poezja śpiewana</genre>
   <status>
-    <done/>
-    <verificators/>
+    <done>
+      <text/>
+      <authors/>
+    </done>
+    <verificators>
+      <verificator>https://spiewnik.wywrota.pl/</verificator>
+    </verificators>
+    <to_do>Uzupełnić akordy w wersach 5–8 pierwszej zwrotki i zweryfikować zapis akordów h- oraz F0 względem nagrania.</to_do>
   </status>
 </song>
