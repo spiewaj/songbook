@@ -5,7 +5,7 @@ body {
   line-height: 1.5;
   margin: 0 auto;
   padding: 1.5em;
-  max-width: 1180px;
+  max-width: 1520px;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -112,6 +112,7 @@ song-row {
   line-height: 1.45;
   padding-top: 0.5ex; /* We would prefer here margin, but padding works with the size observer. */
   color: #212529;
+  white-space: nowrap;
 }
 
 song-row[type="instr"] {
@@ -142,6 +143,7 @@ div.songbody {
   grid-column: 1/2;
   grid-row: 1;
   padding-right: 1em;
+  min-width: 0;
 }
 
 div.song-editor {
