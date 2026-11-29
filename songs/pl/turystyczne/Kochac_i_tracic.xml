@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<song xmlns="http://21wdh.staszic.waw.pl" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://21wdh.staszic.waw.pl https://spiewaj.com/song.xsd" title="Kochać i tracić">
+  <text_author type="solo">Leopold Staff</text_author>
+  <composer type="solo">Robert Leonhard</composer>
+  <artist type="band">Małżeństwo z Rozsądku</artist>
+  <lyric>
+    <block type="verse">
+      <row important_over="true"><ch a="a"/>Kochać i <ch a="h-"/>tracić,</row>
+      <row important_over="true"><ch a="a"/>pragnąć i <ch a="G"/>żałować,</row>
+      <row important_over="true"><ch a="C"/>krzyczeć tęsk<ch a="G"/>nocie „precz!”</row>
+      <row important_over="true"><ch a="a"/>i <ch a="e"/>błagać: <ch a="a"/>„prowadź!”</row>
+      <row important_over="never">Padać boleśnie</row>
+      <row important_over="never">i znów się podnosić,</row>
+      <row important_over="never">oto jest życie:</row>
+      <row important_over="never">nic, a jednak dosyć.</row>
+    </block>
+    <block type="verse">
+      <row important_over="true"><ch a="a"/>Zbiegać za <ch a="h-"/>jednym klej<ch a="a"/>notem pustynie,</row>
+      <row important_over="false"><ch a="a"/>iść w <ch a="h-"/>toń za <ch a="a"/>perłą o cudu urodzie,</row>
+      <row important_over="true"><ch a="F"/>ażeby po nas zostały jedynie</row>
+      <row important_over="true"><ch a="d"/>ślady na <ch a="F0"/>piasku i kręgi na wodzie.</row>
+    </block>
+    <blocklink blocknb="1"/>
+  </lyric>
+  <keywords/>
+  <genre>Poezja śpiewana</genre>
+  <status>
+    <done>
+      <text/>
+      <authors/>
+    </done>
+    <verificators>
+      <verificator>https://spiewnik.wywrota.pl/</verificator>
+    </verificators>
+    <to_do>Uzupełnić akordy w wersach 5–8 pierwszej zwrotki i zweryfikować zapis akordów h- oraz F0 względem nagrania.</to_do>
+  </status>
+</song>
