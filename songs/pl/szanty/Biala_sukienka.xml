@@ -2,38 +2,38 @@
 <song xmlns="http://21wdh.staszic.waw.pl" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://21wdh.staszic.waw.pl https://spiewaj.com/song.xsd" title="Biała sukienka">
   <alias>Czasami gdy mam chandrę i jestem sam</alias>
   <text_author type="solo">Lucjusz Michał Kowalczyk</text_author>
-  <comment>Piosenka żeglarska autorstwa Lucjusza Michała Kowalczyka, spopularyzowana przez zespół Spinakery.</comment>
+  <comment/>
   <composer type="solo">Lucjusz Michał Kowalczyk</composer>
   <artist type="band">Spinakery</artist>
   <lyric>
     <block type="verse">
-      <row important_over="true"><ch a="cis"/>Czasami, gdy mam chandrę <ch a="gis"/>i jestem <ch a="A"/>sam, <ch a="E"/></row>
-      <row important_over="true"><ch a="cis"/>Kieruję wzrok za okno, <ch a="gis"/>wysoko <ch a="A"/>tam, <ch a="H"/><ch a="E"/></row>
-      <row important_over="true"><ch a="Gis7"/>Gdzie nad dachami domów, <ch a="cis"/>i w noc, i <ch a="A"/>dniem, <ch a="E"/></row>
-      <row important_over="true"><ch a="A"/>Nadpływa kołysząca <ch a="E"/>marzeniem, <ch a="H7"/>snem. <ch a="E"/></row>
+      <row important_over="true"><ch a="cis"/>Czasami, gdy mam <ch a="gis"/>chandrę, i <ch a="A"/>jestem <ch a="E"/>sam,</row>
+      <row important_over="true"><ch a="cis"/>Kieruję wzrok za <ch a="gis"/>okno, wy<ch a="A"/>so<ch a="H"/>ko <ch a="E"/>tam,</row>
+      <row important_over="true"><ch a="Gis7"/>Gdzie nad dachami <ch a="cis"/>domów, i <ch a="A"/>w noc, i <ch a="E"/>dniem,</row>
+      <row important_over="true"><ch a="A"/>Nadpływa koły<ch a="E"/>sząca ma<ch a="H7"/>rzeniem, <ch a="E"/>snem.</row>
     </block>
     <block type="chorus">
       <row important_over="true">I ona <ch a="E"/>taka w tej białej su<ch a="H"/>kience,</row>
-      <row important_over="true">Jak piękny <ch a="E"/>ptak, który zapiera w piersi <ch a="A"/>dech. <ch a="E"/></row>
-      <row important_over="true">Chwyciłem <ch a="H"/>mocno jej obie <ch a="E"/>ręce, <ch a="A"/></row>
+      <row important_over="true">Jak piękny <ch a="E"/>ptak, który za<ch a="A"/>piera w piersi <ch a="E"/>dech.</row>
+      <row important_over="true"><ch a="H"/>Chwyciłem <ch a="E"/>mocno jej obie <ch a="A"/>ręce,</row>
       <row important_over="true">Oczaro<ch a="E"/>wany, zasłuchany w słodki <ch a="H"/>śmiech.</row>
       <row important_over="false">I cała <ch a="E"/>w żaglach jak w białej su<ch a="H"/>kience,</row>
-      <row important_over="false">Jak piękny <ch a="E"/>ptak, który zapiera w piersi <ch a="A"/>dech. <ch a="E"/></row>
-      <row important_over="false">Chwyciłem <ch a="H"/>mocno ster w obie <ch a="E"/>ręce <ch a="A"/></row>
-      <row important_over="false">I żeglo<ch a="E"/>wałem zasłuchany w fali <ch a="H"/>śpiew. <ch a="E"/></row>
+      <row important_over="false">Jak piękny <ch a="E"/>ptak, który za<ch a="A"/>piera w piersi <ch a="E"/>dech.</row>
+      <row important_over="false"><ch a="H"/>Chwyciłem <ch a="E"/>mocno ster w obie <ch a="A"/>ręce</row>
+      <row important_over="false">I żeglo<ch a="E"/>wałem zasłuchany w <ch a="H"/>fali <ch a="E"/>śpiew.</row>
     </block>
     <block type="verse">
-      <row important_over="false"><ch a="cis"/>Wspomnienia przemijają, <ch a="gis"/>w sercu <ch a="A"/>żal, <ch a="E"/></row>
-      <row important_over="false"><ch a="cis"/>Wciąż w łajbę się przemienia <ch a="gis"/>dziewczęcy <ch a="A"/>czar. <ch a="H"/><ch a="E"/></row>
-      <row important_over="false"><ch a="Gis7"/>Jeśli mi nie wierzysz, <ch a="cis"/>to gnaj co <ch a="A"/>tchu: <ch a="E"/></row>
-      <row important_over="false"><ch a="A"/>Tam w kei możesz ujrzeć <ch a="E"/>coś z mego <ch a="H7"/>snu. <ch a="E"/></row>
+      <row important_over="false"><ch a="cis"/>Wspomnienia przemi<ch a="gis"/>jają, w <ch a="A"/>sercu <ch a="E"/>żal,</row>
+      <row important_over="false"><ch a="cis"/>Wciąż w łajbę się prze<ch a="gis"/>mienia dziew<ch a="A"/>czę<ch a="H"/>cy <ch a="E"/>czar.</row>
+      <row important_over="false"><ch a="Gis7"/>Jeśli mi nie <ch a="cis"/>wierzysz, to <ch a="A"/>gnaj co <ch a="E"/>tchu:</row>
+      <row important_over="false"><ch a="A"/>Tam w kei możesz <ch a="E"/>ujrzeć coś <ch a="H7"/>z mego <ch a="E"/>snu.</row>
     </block>
     <blocklink blocknb="2"/>
     <block type="verse">
-      <row important_over="false"><ch a="cis"/>Nie wiem, czy jeszcze kiedyś <ch a="gis"/>zobaczę <ch a="A"/>ją, <ch a="E"/></row>
-      <row important_over="false"><ch a="cis"/>Czy tylko w moich myślach <ch a="gis"/>jej oczy <ch a="A"/>lśnią, <ch a="H"/><ch a="E"/></row>
-      <row important_over="false"><ch a="Gis7"/>Gdy pochylona ostro <ch a="cis"/>do wiatru <ch a="A"/>szła, <ch a="E"/></row>
-      <row important_over="false"><ch a="A"/>Znowu się przeplatają <ch a="E"/>obrazy <ch a="H7"/>dwa. <ch a="E"/></row>
+      <row important_over="false"><ch a="cis"/>Nie wiem, czy jeszcze <ch a="gis"/>kiedyś zo<ch a="A"/>baczę <ch a="E"/>ją,</row>
+      <row important_over="false"><ch a="cis"/>Czy tylko w moich <ch a="gis"/>myślach jej <ch a="A"/>o<ch a="H"/>czy <ch a="E"/>lśnią,</row>
+      <row important_over="false"><ch a="Gis7"/>Gdy pochylona <ch a="cis"/>ostro do <ch a="A"/>wiatru <ch a="E"/>szła,</row>
+      <row important_over="false"><ch a="A"/>Znowu się przepla<ch a="E"/>tają ob<ch a="H7"/>razy <ch a="E"/>dwa.</row>
     </block>
     <blocklink blocknb="2"/>
   </lyric>
