@@ -5,46 +5,40 @@
   <artist type="band">Wołosatki</artist>
   <lyric>
     <block type="other">
-      <row important_over="false" style="instr"> <ch a="G"/><ch a="D"/><ch a="e"/><ch a="h"/><ch a="C"/><ch a="G"/><ch a="D"/><ch a="G"/><ch a="D"/><ch a="e"/><ch a="h"/><ch a="C"/><ch a="G"/><ch a="a"/><ch a="D"/><ch a="G"/></row>
+      <row important_over="false" style="instr"><ch a="G"/><ch a="D"/><ch a="e"/><ch a="h"/><ch a="C"/><ch a="G"/><ch a="D"/><ch a="G"/><ch a="D"/><ch a="e"/><ch a="h"/><ch a="C"/><ch a="G"/><ch a="a"/><ch a="D"/><ch a="G"/></row>
     </block>
     <block type="verse">
-      <row important_over="false"><ch a="G"/>Po Beskidzie <ch a="D"/>błądzi jesień,</row>
-      <row important_over="false"><ch a="e"/> Wypłakuje <ch a="h"/>deszczu łzy,</row>
-      <row important_over="false"><ch a="C"/> Na zgarbionych <ch a="G"/>plecach niesie</row>
-      <row important_over="false"><ch a="a"/> Worek siwej <ch a="D"/>mgły.</row>
+      <row important_over="true"><ch a="G"/>Po Beskidzie <ch a="D"/>błądzi jesień,</row>
+      <row important_over="true"><ch a="e"/>wypłakuje <ch a="h"/>deszczu łzy,</row>
+      <row important_over="true"><ch a="C"/>na zgarbionych <ch a="G"/>plecach niesie</row>
+      <row important_over="true"><ch a="a"/>worek siwej <ch a="D"/>mgły.</row>
     </block>
     <block type="verse">
-      <row important_over="false"><ch a="G"/> Pastelowe <ch a="D"/>cienie kładzie</row>
-      <row important_over="false"><ch a="e"/> Zdobiąc rozczoch<ch a="h"/>rany las,</row>
-      <row important_over="false"><ch a="C"/> Nocą rwie w brze<ch a="G"/>miennym sadzie</row>
-      <row important_over="false"><ch a="a"/> Grona słodkich <ch a="D"/>gwiazd, złotych <ch a="G"/>gwiazd.<ch a="G7"/></row>
+      <row important_over="false"><ch a="G"/>Pastelowe <ch a="D"/>cienie kładzie,</row>
+      <row important_over="false"><ch a="e"/>zdobiąc rozczoch<ch a="h"/>rany las,</row>
+      <row important_over="false"><ch a="C"/>nocą rwie w brze<ch a="G"/>miennym sadzie</row>
+      <row important_over="true"><ch a="a"/>grona słodkich <ch a="D"/>gwiazd, złotych <ch a="G"/>gwiazd. <ch a="G7"/></row>
     </block>
     <block type="chorus">
       <bis times="2">
-        <row important_over="false"><ch a="C"/> Jesienią <ch a="D"/>góry są naj<ch a="G"/>szczer<ch a="C"/>sze,</row>
-        <row important_over="false"><ch a="G"/> Żurawim <ch a="D"/>kluczem otwie<ch a="G"/>rają <ch a="G7"/>drzwi.</row>
-        <row important_over="false"><ch a="C"/> Jesienią <ch a="D"/>smutne piszę <ch a="G"/>wier<ch a="C"/>sze,</row>
-        <row important_over="false"><ch a="G"/> Smutne pio<ch a="D"/>senki śpiewam <ch a="G"/>ci.</row>
-        <row important_over="false" style="instr"> <ch a="G"/><ch a="D"/><ch a="e"/><ch a="h"/><ch a="C"/></row>
+        <row important_over="true"><ch a="C"/>Jesienią <ch a="D"/>góry są naj<ch a="G"/>szczer<ch a="C"/>sze,</row>
+        <row important_over="true"><ch a="G"/>żurawim <ch a="D"/>kluczem otwie<ch a="G"/>rają <ch a="G7"/>drzwi.</row>
+        <row important_over="true"><ch a="C"/>Jesienią <ch a="D"/>smutne piszę <ch a="G"/>wier<ch a="C"/>sze,</row>
+        <row important_over="true"><ch a="G"/>smutne pio<ch a="D"/>senki śpiewam <ch a="G"/>ci.</row>
       </bis>
-    </block>
-    <block type="verse">
-      <row important_over="false"><ch a="C"/> Jesienią <ch a="D"/>góry są naj<ch a="G"/>szczer<ch a="C"/>sze,</row>
-      <row important_over="false"><ch a="G"/> Żurawim <ch a="D"/>kluczem otwie<ch a="G"/>rają <ch a="G7"/>drzwi.</row>
-      <row important_over="false"><ch a="C"/> Jesienią <ch a="D"/>smutne piszę <ch a="G"/>wier<ch a="C"/>sze,</row>
-      <row important_over="false"><ch a="G"/> Smutne pio<ch a="D"/>senki śpiewam <ch a="G"/>ci.</row>
+      <row important_over="false" style="instr"><ch a="G"/><ch a="D"/><ch a="e"/><ch a="h"/><ch a="C"/></row>
     </block>
     <block type="verse">
       <row important_over="false"><ch a="G"/>Po Beskidzie <ch a="D"/>błądzą ludzie,</row>
-      <row important_over="false"><ch a="e"/> Kare konie w <ch a="h"/>chmurach rżą.</row>
-      <row important_over="false"><ch a="C"/> Święci pańscy <ch a="G"/>zamiast w niebie</row>
-      <row important_over="false"><ch a="a"/> Po kapliczkach <ch a="D"/>śpią.</row>
+      <row important_over="false"><ch a="e"/>kare konie w <ch a="h"/>chmurach rżą,</row>
+      <row important_over="false"><ch a="C"/>święci pańscy <ch a="G"/>zamiast w niebie</row>
+      <row important_over="false"><ch a="a"/>po kapliczkach <ch a="D"/>śpią.</row>
     </block>
     <block type="verse">
-      <row important_over="false"><ch a="G"/> Kowal w kuźni <ch a="D"/>klepie biedę,</row>
-      <row important_over="false"><ch a="e"/> Czarci wydep<ch a="h"/>tują trakt.</row>
-      <row important_over="false"><ch a="C"/> W pustej cerkwi <ch a="G"/>co niedzielę</row>
-      <row important_over="false"><ch a="a"/> Rzewnie śpiewa <ch a="D"/>wiatr, pobożny <ch a="G"/>wiatr.<ch a="G7"/></row>
+      <row important_over="false"><ch a="G"/>Kowal w kuźni <ch a="D"/>klepie biedę,</row>
+      <row important_over="false"><ch a="e"/>czarci wydep<ch a="h"/>tują trakt,</row>
+      <row important_over="false"><ch a="C"/>w pustej cerkwi <ch a="G"/>co niedzielę</row>
+      <row important_over="false"><ch a="a"/>rzewnie śpiewa <ch a="D"/>wiatr, pobożny <ch a="G"/>wiatr. <ch a="G7"/></row>
     </block>
     <blocklink blocknb="4"/>
   </lyric>
@@ -52,8 +46,15 @@
     <guitar barre="3"/>
   </music>
   <keywords/>
+  <genre>Piosenka turystyczna</genre>
   <status>
-    <done/>
-    <verificators/>
+    <done>
+      <text/>
+      <authors/>
+      <chords>chord positioning</chords>
+    </done>
+    <verificators>
+      <verificator>https://www.wolosatki.pl/</verificator>
+    </verificators>
   </status>
 </song>
