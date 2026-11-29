@@ -7,7 +7,6 @@ on:
 permissions:
   contents: read
   packages: read
-  pull-requests: write
 jobs:
   Generate-artifacts:
     runs-on: ubuntu-latest
@@ -65,14 +64,27 @@ jobs:
             curl --fail -v --data-binary "@/workspace/build/songs_tex/${format}.pdf" "${LINK}" -H 'Content-Type: application/pdf'
           done
 
-      - name: Comment PR
-        uses: mshick/add-pr-comment@v2
+      - name: Prepare PR comment metadata
         if: steps.changed-xml-files.outputs.any_changed == 'true'
-        continue-on-error: true
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          mkdir -p /tmp/pr_comment_metadata
+          python3 -c '
+          import json, os
+          data = {
+              "pr_number": int(os.environ["PR_NUMBER"]),
+              "link_a4": os.environ["link_a4"],
+              "link_a5": os.environ["link_a5"],
+          }
+          with open("/tmp/pr_comment_metadata/metadata.json", "w", encoding="utf-8") as f:
+              json.dump(data, f)
+          '
+
+      - name: Upload PR comment metadata
+        if: steps.changed-xml-files.outputs.any_changed == 'true'
+        uses: actions/upload-artifact@v4
         with:
-          message: |
-            New PDFs [A4](${{ env.link_a4 }}?alt=media), [A5](${{ env.link_a5 }}?alt=media) is ready, my lord (available for ~14 days).
-            
-            Cieplutkie PDFy [A4](${{ env.link_a4 }}?alt=media), [A5](${{ env.link_a5 }}?alt=media) podano.
-          proxy-url: ${{ github.event.pull_request.head.repo.full_name != github.repository && 'https://editor-github-pr-proxy-2tnk3uvmqq-ey.a.run.app' || '' }}
+          name: pr-pdf-comment
+          path: /tmp/pr_comment_metadata/metadata.json
       - run: echo "DONE"
