@@ -9,37 +9,37 @@
 	<original_title/>
 	<lyric>
 		<block type="verse">
-			<row important_over="true">B<ch a="C"/>ędziesz zb<ch a="G"/>ierać kwi<ch a="C"/>aty, <ch a="G"/></row>
-			<row important_over="true">b<ch a="C"/>ędziesz si<ch a="G"/>ę uśmi<ch a="C"/>echać, <ch a="G"/></row>
-			<row important_over="false">b<ch a="C"/>ędziesz l<ch a="G"/>iczyć gwi<ch a="C"/>azdy, <ch a="G"/></row>
-			<row important_over="false">b<ch a="C"/>ędziesz n<ch a="G"/>a mnie czek<ch a="C"/>ać. <ch a="C7"/></row>
+			<row important_over="true"><ch a="C"/>Będziesz <ch a="G"/>zbierać <ch a="C"/>kwiaty, <ch a="G"/></row>
+			<row important_over="false"><ch a="C"/>będziesz <ch a="G"/>się u<ch a="C"/>śmiechać, <ch a="G"/></row>
+			<row important_over="false"><ch a="C"/>będziesz <ch a="G"/>liczyć <ch a="C"/>gwiazdy, <ch a="G"/></row>
+			<row important_over="true"><ch a="C"/>będziesz <ch a="G"/>na mnie <ch a="C"/>czekać. <ch a="C7"/></row>
 		</block>
 		<block type="chorus">
-			<row important_over="true">I t<ch a="f"/>y, właśnie t<ch a="c"/>y, będziesz m<ch a="f"/>oją p<ch a="G"/>ani<ch a="c"/>ą, <ch a="C7"/></row>
-			<row important_over="true">i t<ch a="f"/>y, tylko t<ch a="c"/>y, będziesz m<ch a="f"/>oją p<ch a="G"/>ani<ch a="c"/>ą.</row>
+			<row important_over="true">I <ch a="f"/>ty, właśnie <ch a="c"/>ty, będziesz <ch a="f"/>moją <ch a="G"/>pa<ch a="c"/>nią, <ch a="C7"/></row>
+			<row important_over="true">i <ch a="f"/>ty, tylko <ch a="c"/>ty, będziesz <ch a="f"/>moją <ch a="G"/>pa<ch a="c"/>nią.</row>
 		</block>
 		<block type="verse">
-			<row important_over="true">B<ch a="Gis"/>ędą ci gr<ch a="Dis"/>ały skrzypce lip<ch a="f"/>owe, <ch a="c"/></row>
-			<row important_over="true">będą śpiew<ch a="f"/>ały jarzębin<ch a="c"/>owe</row>
-			<row important_over="false">drz<ch a="g"/>ewa, l<ch a="Dis"/>iście, pt<ch a="f"/>aki wsz<ch a="G"/>ystkie.</row>
+			<row important_over="true"><ch a="Gis"/>Będą ci grały <ch a="Dis"/>skrzypce lipowe,</row>
+			<row important_over="true"><ch a="f"/>będą śpiewały <ch a="c"/>jarzębinowe</row>
+			<row important_over="true"><ch a="g"/>drzewa, <ch a="Dis"/>liście, <ch a="f"/>ptaki <ch a="G"/>wszystkie.</row>
 		</block>
 		<block type="verse">
-			<row important_over="false">B<ch a="C"/>ędę z t<ch a="G"/>obą t<ch a="C"/>ańczyć, <ch a="G"/></row>
-			<row important_over="false">b<ch a="C"/>ajki op<ch a="G"/>owi<ch a="C"/>adać, <ch a="G"/></row>
-			<row important_over="false">sł<ch a="C"/>ońce z p<ch a="G"/>omarańcz<ch a="C"/>y <ch a="G"/></row>
-			<row important_over="false">w tw<ch a="C"/>oje dł<ch a="G"/>onie skład<ch a="C"/>ać. <ch a="C7"/></row>
+			<row important_over="false"><ch a="C"/>Będę z <ch a="G"/>tobą <ch a="C"/>tańczyć, <ch a="G"/></row>
+			<row important_over="false"><ch a="C"/>bajki <ch a="G"/>opo<ch a="C"/>wiadać, <ch a="G"/></row>
+			<row important_over="false"><ch a="C"/>słońce z <ch a="G"/>poma<ch a="C"/>rańczy <ch a="G"/></row>
+			<row important_over="false"><ch a="C"/>w twoje <ch a="G"/>dłonie <ch a="C"/>składać. <ch a="C7"/></row>
 		</block>
 		<blocklink blocknb="2"/>
 		<block type="verse">
-			<row important_over="false">B<ch a="Gis"/>ędą ci gr<ch a="Dis"/>ały nocą sierpni<ch a="f"/>ową <ch a="c"/></row>
-			<row important_over="false">wi<ch a="f"/>atry stroj<ch a="c"/>one barwą słońca,</row>
-			<row important_over="false">b<ch a="g"/>ędą śpi<ch a="Dis"/>ewały, śpi<ch a="f"/>ewały bez k<ch a="G"/>ońca.</row>
+			<row important_over="false"><ch a="Gis"/>Będą ci grały <ch a="Dis"/>nocą sierpniową</row>
+			<row important_over="false"><ch a="f"/>wiatry strojone <ch a="c"/>barwą słońca,</row>
+			<row important_over="false"><ch a="g"/>będą śpie<ch a="Dis"/>wały, śpie<ch a="f"/>wały bez <ch a="G"/>końca.</row>
 		</block>
 		<block type="verse">
-			<row important_over="false">B<ch a="C"/>ędziesz mi<ch a="G"/>ała imi<ch a="C"/>ę <ch a="G"/></row>
-			<row important_over="false">j<ch a="C"/>ak wiosi<ch a="G"/>enna r<ch a="C"/>óża, <ch a="G"/></row>
-			<row important_over="false">b<ch a="C"/>ędziesz mi<ch a="G"/>ała mił<ch a="C"/>ość <ch a="G"/></row>
-			<row important_over="false">j<ch a="C"/>ak jes<ch a="G"/>ienna b<ch a="C"/>urza. <ch a="C7"/></row>
+			<row important_over="false"><ch a="C"/>Będziesz <ch a="G"/>miała <ch a="C"/>imię <ch a="G"/></row>
+			<row important_over="false"><ch a="C"/>jak wio<ch a="G"/>senna <ch a="C"/>róża, <ch a="G"/></row>
+			<row important_over="false"><ch a="C"/>będziesz <ch a="G"/>miała <ch a="C"/>miłość <ch a="G"/></row>
+			<row important_over="false"><ch a="C"/>jak je<ch a="G"/>sienna <ch a="C"/>burza. <ch a="C7"/></row>
 		</block>
 		<blocklink blocknb="2"/>
 	</lyric>
