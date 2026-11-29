@@ -12,6 +12,41 @@ function edit(file) {
     d.submit();
 }
 
+// Auto-redirect to editor when opening a song URL with #edit
+(function() {
+    function getSongEditFile() {
+        const tagged = document.querySelector('a[data-edit-file]');
+        if (tagged) {
+            const f = tagged.getAttribute('data-edit-file');
+            if (f) return f;
+        }
+        const editLink = document.querySelector('a[href="#edit"][onclick]');
+        if (editLink) {
+            const match = (editLink.getAttribute('onclick') || '').match(/edit\(['"]([^'"]+)['"]\)/);
+            if (match) return match[1];
+        }
+        return null;
+    }
+
+    function maybeRedirectToEdit() {
+        if (!/^#edit(?:&|$)/i.test(window.location.hash || '')) return;
+        const file = getSongEditFile();
+        if (!file) return;
+        // Strip #edit before submitting so browser Back returns cleanly to the song page
+        if (window.history && typeof window.history.replaceState === 'function') {
+            window.history.replaceState(null, '', window.location.pathname + window.location.search);
+        }
+        edit(file);
+    }
+
+    if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', maybeRedirectToEdit);
+    } else {
+        maybeRedirectToEdit();
+    }
+    window.addEventListener('hashchange', maybeRedirectToEdit);
+})();
+
 // Shared utility function for HTML escaping
 function escapeHtml(text) {
     if (text === null || text === undefined) return '';
