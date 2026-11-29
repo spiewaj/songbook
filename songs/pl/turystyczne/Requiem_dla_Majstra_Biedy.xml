@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<song xmlns="http://21wdh.staszic.waw.pl" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://21wdh.staszic.waw.pl https://spiewaj.com/song.xsd" title="Requiem dla Majstra Biedy">
+  <text_author>Maciej Służała</text_author>
+  <artist type="solo">Maciej Służała</artist>
+  <lyric>
+    <block type="verse">
+      <row important_over="true">Od<ch a="h"/>ciśnięty wibramu ślad w śniegu <ch a="e"/>co napadał wczoraj</row>
+      <row important_over="true">Rozm<ch a="A7"/>oknięty deszczowy świat, pochmurny <ch a="h"/>dzień</row>
+      <row important_over="true">Mo<ch a="h"/>notonny kroków plask, ptasi tra<ch a="e"/>kt wydeptany w niebie</row>
+      <row important_over="true">Szarej <ch a="A7"/>mgły wystrzępiony łat targa zimny w<ch a="h"/>iatr</row>
+    </block>
+    <block type="chorus">
+      <row important_over="true">Jeszcze <ch a="G"/>tyle niewidzianych d<ch a="A"/>róg</row>
+      <row important_over="true">Jeszcze <ch a="h"/>tyle zapomnianych <ch a="E7"/>stron</row>
+      <row important_over="true">Niew<ch a="e"/>itanych drzew, roześmianych słońc</row>
+      <row important_over="true">Trzeba <ch a="Fis"/>wracać. Trzeba znaleźć własny <ch a="h"/>dom</row>
+    </block>
+    <block type="verse">
+      <row important_over="true">Nawet ps<ch a="h"/>a przegonił ktoś kijem po<ch a="e"/>rzuconym w rowie koło drogi</row>
+      <row important_over="true">Płatkiem s<ch a="A7"/>era przełożony chleb zjesz dzisiaj <ch a="h"/>sam</row>
+      <row important_over="true">Og<ch a="h"/>rzać się w kręgu ognia - próżny sen, p<ch a="e"/>opiół z wiatrem gdzieś uleciał w ciemną zamieć</row>
+      <row important_over="true">Pusty w<ch a="A7"/>orek wstyd na grzbiecie nieść - wracać <ch a="h"/>czas</row>
+    </block>
+    <blocklink blocknb="2"/>
+    <block type="verse">
+      <row important_over="false">Nie ma n<ch a="h"/>awet przed kim czapki zdjąć, s<ch a="e"/>ztywno stoją dziś bezlistne zmarzłe drzewa</row>
+      <row important_over="false">Nie ma z k<ch a="A7"/>im pogadać - jak, gdzie, dokąd, skąd? Błotnisty t<ch a="h"/>rakt</row>
+      <row important_over="false">Cz<ch a="h"/>y wystarczy sił, by wrócić tu za rok, czy <ch a="e"/>wystarczy aby dotrzeć dokądkolwiek?</row>
+      <row important_over="false">Przecież mus<ch a="A7"/>isz z wiatrem za pan brat wyjść na sz<ch a="h"/>lak</row>
+    </block>
+    <blocklink blocknb="2"/>
+  </lyric>
+  <keywords/>
+  <status>
+    <done/>
+    <verificators/>
+  </status>
+</song>
