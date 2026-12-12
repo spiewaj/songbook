@@ -6,6 +6,18 @@ body {
     padding: 1.5em;
 }
 
+/* Reserve fixed 1em box for Material Symbols so ligature text never causes CLS while font loads */
+.material-symbols-outlined {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1;
+    overflow: hidden;
+    flex-shrink: 0;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
 h1 {
     font-size: 1.8em;
     margin-top: 0.3em;
