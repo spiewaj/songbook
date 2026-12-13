@@ -406,6 +406,12 @@ def main():
         os.remove(firebase_client_js_path)
     os.symlink(os.path.join(sb.repo_dir(), 'src', 'html', 'templates', "firebase_client.js"), firebase_client_js_path)
 
+    # Create symlink for transpose.js
+    transpose_js_path = os.path.join(target_dir, "transpose.js")
+    if os.path.exists(transpose_js_path):
+        os.remove(transpose_js_path)
+    os.symlink(os.path.join(sb.repo_dir(), 'src', 'html', 'templates', "transpose.js"), transpose_js_path)
+
     # Create symlinks for songbook_edit files
     songbook_edit_files = ["songbook_edit.html", "songbook_edit.js", "songbook_edit.css"]
     for filename in songbook_edit_files:

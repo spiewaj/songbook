@@ -967,6 +967,87 @@ export const FirebaseSongbook = {
                 invite
             };
         }
+    },
+
+    /**
+     * Returns a persistent voter ID for transposition votes:
+     * 'u_<uid>' for signed-in users, or 'a_<uuid>' stored in localStorage for anonymous visitors.
+     */
+    getTranspositionVoterInfo() {
+        const user = auth.currentUser;
+        if (user && user.uid) {
+            return { voterId: `u_${user.uid}`, isAnonymous: false };
+        }
+        const storageKey = 'spiewaj_anon_voter_id';
+        let anonId = null;
+        try {
+            anonId = localStorage.getItem(storageKey);
+            if (!anonId || !/^a_[a-zA-Z0-9_-]{8,64}$/.test(anonId)) {
+                const raw = (typeof crypto !== 'undefined' && crypto.randomUUID)
+                    ? crypto.randomUUID().replace(/-/g, '')
+                    : `${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 12)}`;
+                anonId = `a_${raw}`;
+                localStorage.setItem(storageKey, anonId);
+            }
+        } catch (e) {
+            anonId = `a_tmp_${Math.random().toString(36).slice(2, 12)}`;
+        }
+        return { voterId: anonId, isAnonymous: true };
+    },
+
+    /**
+     * Fetches aggregated transposition votes for a song.
+     */
+    async getTranspositionVotes(songId) {
+        if (!songId) return { counts: {}, totalVotes: 0, topSemitones: null, topCount: 0, userVote: null };
+        const { voterId } = this.getTranspositionVoterInfo();
+        const votesCol = collection(db, 'song_transposition_votes', songId, 'votes');
+        const snap = await getDocs(votesCol);
+        const counts = {};
+        let totalVotes = 0;
+        let userVote = null;
+
+        snap.forEach(docSnap => {
+            const data = docSnap.data();
+            const sem = data && typeof data.semitones === 'number' ? Math.trunc(data.semitones) : null;
+            if (sem === null || sem < -6 || sem > 6) return;
+            counts[sem] = (counts[sem] || 0) + 1;
+            totalVotes += 1;
+            if (docSnap.id === voterId) {
+                userVote = sem;
+            }
+        });
+
+        let topSemitones = null;
+        let topCount = 0;
+        for (const [semStr, count] of Object.entries(counts)) {
+            const sem = Number(semStr);
+            if (count > topCount || (count === topCount && topSemitones !== null && Math.abs(sem) < Math.abs(topSemitones))) {
+                topCount = count;
+                topSemitones = sem;
+            }
+        }
+
+        return { counts, totalVotes, topSemitones, topCount, userVote };
+    },
+
+    /**
+     * Submits or updates the current voter's favorite transposition (-6..+6) for a song.
+     */
+    async voteTransposition(songId, semitones) {
+        if (!songId) throw new Error('Missing songId');
+        const sem = Math.trunc(Number(semitones));
+        if (!Number.isInteger(sem) || sem < -6 || sem > 6) {
+            throw new Error('Transposition must be an integer between -6 and +6');
+        }
+        const { voterId, isAnonymous } = this.getTranspositionVoterInfo();
+        const voteRef = doc(db, 'song_transposition_votes', songId, 'votes', voterId);
+        await setDoc(voteRef, {
+            semitones: sem,
+            isAnonymous,
+            updatedAt: serverTimestamp()
+        });
+        return this.getTranspositionVotes(songId);
     }
 };
 

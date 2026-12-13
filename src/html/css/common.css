@@ -781,3 +781,216 @@ div.top-navigation {
     background: rgba(248, 249, 250, 0.92);
     color: #212529;
 }
+
+/* --- Song Transposition Picker & Voting Bar --- */
+.transposition-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.55em 0.9em;
+    margin-top: 0.7em;
+    margin-bottom: 0.4em;
+    padding: 0.5em 0.95em;
+    min-height: 2.35em;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+    font-size: 0.9rem;
+    color: #495057;
+}
+
+.transpose-title {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-weight: 500;
+    color: #495057;
+    white-space: nowrap;
+}
+
+.transpose-title .material-symbols-outlined {
+    font-size: 1.1rem;
+    color: #0056b3;
+}
+
+.transpose-controls,
+.transpose-voting {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4em;
+}
+
+.transpose-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.9em;
+    height: 1.9em;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    background-color: #f8f9fa;
+    color: #212529;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.transpose-btn:hover {
+    background-color: #e7f1ff;
+    border-color: #0056b3;
+    color: #0056b3;
+}
+
+.transpose-select {
+    height: 2.05em;
+    padding: 0 0.55em;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #212529;
+    font-family: inherit;
+    font-size: 0.88rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.transpose-reset {
+    padding: 0.25em 0.6em;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    background-color: transparent;
+    color: #6c757d;
+    font-family: inherit;
+    font-size: 0.82rem;
+    cursor: pointer;
+}
+
+.transpose-reset:hover {
+    background-color: #f1f3f5;
+    color: #212529;
+}
+
+.transpose-vote-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0.28em 0.7em;
+    border: 1px solid #ced4da;
+    border-radius: 16px;
+    background-color: #f8f9fa;
+    color: #495057;
+    font-family: inherit;
+    font-size: 0.84rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.transpose-vote-btn .material-symbols-outlined {
+    font-size: 0.98rem;
+}
+
+.transpose-vote-btn:hover:not(:disabled) {
+    background-color: #e7f1ff;
+    border-color: #0056b3;
+    color: #0056b3;
+}
+
+.transpose-vote-btn.voted {
+    background-color: #e7f1ff;
+    border-color: #0056b3;
+    color: #0056b3;
+    font-weight: 600;
+}
+
+.transpose-vote-btn:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.transpose-fav-pill {
+    padding: 0.25em 0.65em;
+    border: 1px solid #ffe082;
+    border-radius: 16px;
+    background-color: #fff8e1;
+    color: #8d5b00;
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.transpose-fav-pill:hover {
+    background-color: #ffecb3;
+}
+
+.transpose-fav-pill.is-active {
+    border-color: #f59f00;
+    font-weight: 600;
+}
+
+.transpose-status {
+    font-size: 0.8rem;
+    color: #2b8a3e;
+}
+
+[data-theme="dark"] .transposition-bar {
+    background-color: #1e1e1e;
+    border-color: #333;
+    color: #d0d0d0;
+}
+
+[data-theme="dark"] .transpose-title {
+    color: #d0d0d0;
+}
+
+[data-theme="dark"] .transpose-title .material-symbols-outlined {
+    color: #66b0ff;
+}
+
+[data-theme="dark"] .transpose-btn,
+[data-theme="dark"] .transpose-select,
+[data-theme="dark"] .transpose-vote-btn {
+    background-color: #2a2a2a;
+    border-color: #444;
+    color: #e0e0e0;
+}
+
+[data-theme="dark"] .transpose-btn:hover,
+[data-theme="dark"] .transpose-vote-btn:hover:not(:disabled),
+[data-theme="dark"] .transpose-vote-btn.voted {
+    background-color: #1c3554;
+    border-color: #66b0ff;
+    color: #66b0ff;
+}
+
+[data-theme="dark"] .transpose-reset {
+    border-color: #444;
+    color: #aaa;
+}
+
+[data-theme="dark"] .transpose-reset:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+[data-theme="dark"] .transpose-fav-pill {
+    background-color: #332910;
+    border-color: #7c5c10;
+    color: #ffd43b;
+}
+
+[data-theme="dark"] .transpose-status {
+    color: #69db7c;
+}
+
+@media print {
+    .transposition-bar {
+        display: none !important;
+    }
+}
