@@ -145,14 +145,14 @@ function initTranspositionBar() {
     let firebaseApi = null;
     let isVoting = false;
 
-    // Populate select options (-6..+6) with optional preview of first chord
+    // Populate select options (-6..+6) with compact first-chord preview
     if (selectEl) {
         selectEl.innerHTML = '';
         for (let s = -6; s <= 6; s++) {
             const opt = document.createElement('option');
             opt.value = String(s);
-            const offsetStr = s === 0 ? '0 (oryginał)' : formatSemitoneOffset(s);
-            const keyHint = firstChordOrig ? ` · ${transposeChordText(firstChordOrig, s)}` : '';
+            const offsetStr = formatSemitoneOffset(s);
+            const keyHint = firstChordOrig ? ` (${transposeChordText(firstChordOrig, s)})` : '';
             opt.textContent = `${offsetStr}${keyHint}`;
             selectEl.appendChild(opt);
         }
@@ -179,7 +179,8 @@ function initTranspositionBar() {
             if (votesState.topSemitones !== null && votesState.topCount > 0) {
                 const topStr = votesState.topSemitones === 0 ? '0' : formatSemitoneOffset(votesState.topSemitones);
                 const topKey = firstChordOrig ? ` (${transposeChordText(firstChordOrig, votesState.topSemitones)})` : '';
-                favBtn.textContent = `★ Ulubiona: ${topStr}${topKey} · ${formatVotesLabel(votesState.topCount)}`;
+                favBtn.textContent = `★ ${topStr} (${votesState.topCount})`;
+                favBtn.title = `Ulubiona transpozycja: ${topStr}${topKey} · ${formatVotesLabel(votesState.topCount)}`;
                 favBtn.hidden = false;
                 favBtn.classList.toggle('is-active', votesState.topSemitones === currentSemitones);
             } else {

@@ -787,32 +787,42 @@ div.top-navigation {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.55em 0.9em;
-    margin-top: 0.7em;
-    margin-bottom: 0.4em;
-    padding: 0.5em 0.95em;
-    min-height: 2.35em;
+    gap: 0.35em 0.55em;
+    margin: 0.45em 0 0.25em;
+    padding: 0.28em 0.6em;
+    min-height: 2em;
     box-sizing: border-box;
-    background-color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.55);
     border: 1px solid #e9ecef;
-    border-radius: 8px;
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
-    font-size: 0.9rem;
-    color: #495057;
+    border-radius: 6px;
+    font-size: 0.78rem;
+    color: #6c757d;
+    opacity: 0.85;
+    transition: opacity 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.transposition-bar:hover,
+.transposition-bar:focus-within {
+    opacity: 1;
+    background-color: #ffffff;
+    border-color: #dee2e6;
 }
 
 .transpose-title {
     display: inline-flex;
     align-items: center;
-    gap: 4px;
+    gap: 3px;
+    font-size: 0.74rem;
     font-weight: 500;
-    color: #495057;
+    color: #868e96;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
     white-space: nowrap;
 }
 
 .transpose-title .material-symbols-outlined {
-    font-size: 1.1rem;
-    color: #0056b3;
+    font-size: 0.95rem;
+    color: #868e96;
 }
 
 .transpose-controls,
@@ -820,23 +830,24 @@ div.top-navigation {
     display: inline-flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.4em;
+    gap: 0.3em;
 }
 
 .transpose-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 1.9em;
-    height: 1.9em;
-    border: 1px solid #ced4da;
-    border-radius: 6px;
+    width: 1.65em;
+    height: 1.65em;
+    flex-shrink: 0;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
     background-color: #f8f9fa;
-    color: #212529;
-    font-size: 1rem;
+    color: #495057;
+    font-size: 0.88rem;
     font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.15s ease, border-color 0.15s ease;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
 .transpose-btn:hover {
@@ -846,26 +857,27 @@ div.top-navigation {
 }
 
 .transpose-select {
-    height: 2.05em;
-    padding: 0 0.55em;
-    border: 1px solid #ced4da;
-    border-radius: 6px;
+    height: 1.85em;
+    min-width: 4.5em;
+    padding: 0 0.35em;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
     background-color: #ffffff;
-    color: #212529;
+    color: #495057;
     font-family: inherit;
-    font-size: 0.88rem;
+    font-size: 0.78rem;
     font-weight: 500;
     cursor: pointer;
 }
 
 .transpose-reset {
-    padding: 0.25em 0.6em;
-    border: 1px solid #dee2e6;
-    border-radius: 6px;
+    padding: 0.18em 0.45em;
+    border: 1px solid #e9ecef;
+    border-radius: 5px;
     background-color: transparent;
-    color: #6c757d;
+    color: #868e96;
     font-family: inherit;
-    font-size: 0.82rem;
+    font-size: 0.74rem;
     cursor: pointer;
 }
 
@@ -877,21 +889,22 @@ div.top-navigation {
 .transpose-vote-btn {
     display: inline-flex;
     align-items: center;
-    gap: 5px;
-    padding: 0.28em 0.7em;
-    border: 1px solid #ced4da;
-    border-radius: 16px;
-    background-color: #f8f9fa;
-    color: #495057;
+    justify-content: center;
+    gap: 4px;
+    padding: 0.2em 0.55em;
+    border: 1px solid #dee2e6;
+    border-radius: 12px;
+    background-color: transparent;
+    color: #6c757d;
     font-family: inherit;
-    font-size: 0.84rem;
+    font-size: 0.75rem;
     font-weight: 500;
     cursor: pointer;
     transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
 .transpose-vote-btn .material-symbols-outlined {
-    font-size: 0.98rem;
+    font-size: 0.88rem;
 }
 
 .transpose-vote-btn:hover:not(:disabled) {
@@ -902,7 +915,7 @@ div.top-navigation {
 
 .transpose-vote-btn.voted {
     background-color: #e7f1ff;
-    border-color: #0056b3;
+    border-color: #74c0fc;
     color: #0056b3;
     font-weight: 600;
 }
@@ -913,52 +926,104 @@ div.top-navigation {
 }
 
 .transpose-fav-pill {
-    padding: 0.25em 0.65em;
-    border: 1px solid #ffe082;
-    border-radius: 16px;
-    background-color: #fff8e1;
-    color: #8d5b00;
+    padding: 0.18em 0.5em;
+    border: 1px solid #f1e3b4;
+    border-radius: 12px;
+    background-color: #fffdf5;
+    color: #8d6e1f;
     font-family: inherit;
-    font-size: 0.82rem;
+    font-size: 0.74rem;
     font-weight: 500;
     cursor: pointer;
     white-space: nowrap;
 }
 
 .transpose-fav-pill:hover {
-    background-color: #ffecb3;
+    background-color: #fff3cd;
 }
 
 .transpose-fav-pill.is-active {
-    border-color: #f59f00;
+    border-color: #e6c65c;
     font-weight: 600;
 }
 
 .transpose-status {
-    font-size: 0.8rem;
+    font-size: 0.72rem;
     color: #2b8a3e;
 }
 
+/* On wider screens, dock narrow transposition box to the right side of the page */
+@media (min-width: 900px) {
+    .transposition-bar {
+        float: right;
+        clear: right;
+        width: 170px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.35em;
+        margin: 0.55em 0 0.75em 1.25em;
+        padding: 0.45em 0.55em;
+    }
+
+    .transpose-controls {
+        display: flex;
+        flex-wrap: nowrap;
+        width: 100%;
+    }
+
+    .transpose-select {
+        flex: 1 1 auto;
+        min-width: 0;
+        width: 100%;
+    }
+
+    .transpose-reset {
+        width: 100%;
+        text-align: center;
+    }
+
+    .transpose-voting {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.28em;
+    }
+
+    .transpose-vote-btn,
+    .transpose-fav-pill {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .transpose-status {
+        text-align: center;
+    }
+}
+
 [data-theme="dark"] .transposition-bar {
+    background-color: rgba(30, 30, 30, 0.55);
+    border-color: #2e2e2e;
+    color: #a0a0a0;
+}
+
+[data-theme="dark"] .transposition-bar:hover,
+[data-theme="dark"] .transposition-bar:focus-within {
     background-color: #1e1e1e;
-    border-color: #333;
-    color: #d0d0d0;
+    border-color: #3d3d3d;
 }
 
-[data-theme="dark"] .transpose-title {
-    color: #d0d0d0;
-}
-
+[data-theme="dark"] .transpose-title,
 [data-theme="dark"] .transpose-title .material-symbols-outlined {
-    color: #66b0ff;
+    color: #8a8a8a;
 }
 
 [data-theme="dark"] .transpose-btn,
 [data-theme="dark"] .transpose-select,
 [data-theme="dark"] .transpose-vote-btn {
-    background-color: #2a2a2a;
-    border-color: #444;
-    color: #e0e0e0;
+    background-color: #252525;
+    border-color: #3a3a3a;
+    color: #c8c8c8;
 }
 
 [data-theme="dark"] .transpose-btn:hover,
@@ -970,19 +1035,19 @@ div.top-navigation {
 }
 
 [data-theme="dark"] .transpose-reset {
-    border-color: #444;
-    color: #aaa;
+    border-color: #3a3a3a;
+    color: #999;
 }
 
 [data-theme="dark"] .transpose-reset:hover {
-    background-color: #333;
+    background-color: #303030;
     color: #fff;
 }
 
 [data-theme="dark"] .transpose-fav-pill {
-    background-color: #332910;
-    border-color: #7c5c10;
-    color: #ffd43b;
+    background-color: #2b2412;
+    border-color: #5c4918;
+    color: #e6c65c;
 }
 
 [data-theme="dark"] .transpose-status {
