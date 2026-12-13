@@ -54,10 +54,12 @@ def main():
     for css_file in CSS_FILES:
         path_tmp_css = os.path.join(sb.repo_dir(), 'src', 'html', 'css', css_file)
         os.symlink(path_tmp_css, os.path.join(path_css, css_file))
-    if not os.path.exists(os.path.join(target_dir, "common.js")):
-        os.symlink(
-            os.path.join(sb.repo_dir(), 'src', 'html', 'templates', 'common.js'),
-            os.path.join(target_dir, 'common.js'))
+    for js_file in ("common.js", "firebase_client.js", "transpose.js"):
+        dest_js = os.path.join(target_dir, js_file)
+        if not os.path.exists(dest_js):
+            os.symlink(
+                os.path.join(sb.repo_dir(), 'src', 'html', 'templates', js_file),
+                dest_js)
 
 if __name__ == "__main__":
     main()

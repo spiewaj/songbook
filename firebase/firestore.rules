@@ -118,5 +118,24 @@ service cloud.firestore {
         isAdmin()
       );
     }
+
+    // Song Transposition Votes (supports both authenticated and anonymous voters)
+    match /song_transposition_votes/{songId}/votes/{voterId} {
+      allow read: if true;
+      allow create, update: if
+        request.resource.data.keys().hasOnly(['semitones', 'updatedAt', 'isAnonymous']) &&
+        request.resource.data.semitones is int &&
+        request.resource.data.semitones >= -6 &&
+        request.resource.data.semitones <= 6 &&
+        request.resource.data.isAnonymous is bool &&
+        (
+          (isAuthenticated() && voterId == ('u_' + request.auth.uid) && request.resource.data.isAnonymous == false) ||
+          (!isAuthenticated() && voterId.matches('^a_[a-zA-Z0-9_-]{8,64}$') && request.resource.data.isAnonymous == true)
+        );
+      allow delete: if
+        (isAuthenticated() && voterId == ('u_' + request.auth.uid)) ||
+        (!isAuthenticated() && voterId.matches('^a_[a-zA-Z0-9_-]{8,64}$')) ||
+        isAdmin();
+    }
   }
 }
