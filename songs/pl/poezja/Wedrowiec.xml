@@ -2,29 +2,29 @@
 <song xmlns="http://21wdh.staszic.waw.pl" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://21wdh.staszic.waw.pl https://spiewaj.com/song.xsd" title="Wędrowiec">
 	<alias>Nie oglądaj się za siebie kiedy wstaje brzask</alias>
 	<text_author type="solo">Adam Szarek</text_author>
-	<comment>Słowa: Adam Szarek do melodii węgierskiego zespołu rockowego Skorpió. Piosenka w wykonaniu toruńskiej grupy „Wespół” została laureatką festiwalu Bazuna w 1975 r.</comment>
+	<comment>Melodia węgierskiego zespołu rockowego Skorpió. Piosenka w wykonaniu toruńskiej grupy „Wespół” została laureatką festiwalu Bazuna w 1975 r.</comment>
 	<composer type="solo">Károly Frenreisz</composer>
 	<artist type="band">Wespół</artist>
 	<translator/>
-	<original_title/>
+	<original_title>Így szólt hozzám a dédapám</original_title>
 	<lyric>
 		<block type="verse">
-			<row important_over="true">Nie oglądaj się za si<ch a="a"/>ebie, kiedy wstaje brz<ch a="C"/>ask,</row>
-			<row important_over="true">R<ch a="G"/>uszaj dalej w świat, nie zatrz<ch a="E"/>ymuj si<ch a="a"/>ę.</row>
+			<row important_over="true">Ni<ch a="a"/>e oglądaj się za siebie, ki<ch a="C"/>edy wstaje brzask,</row>
+			<row important_over="true">R<ch a="G"/>uszaj dalej w świat, nie zatrz<ch a="d"/>ymuj si<ch a="a"/>ę.</row>
 			<row important_over="false">S<ch a="a"/>am wybierasz swoją drogę — z wi<ch a="C"/>atrem czy pod wiatr,</row>
-			<row important_over="false">Zn<ch a="G"/>asz tu każdy szlak, przestrz<ch a="E"/>eń woła ci<ch a="a"/>ę.</row>
+			<row important_over="false">Zn<ch a="G"/>asz tu każdy szlak, przestrz<ch a="d"/>eń woła ci<ch a="a"/>ę.</row>
 		</block>
 		<block type="chorus">
-			<row important_over="true">Przecież wi<ch a="C"/>esz, że dla ciebie k<ch a="G"/>ażdy nowy dzi<ch a="a"/>eń,</row>
-			<row important_over="false">Przecież wi<ch a="C"/>esz, że dla ciebie chł<ch a="G"/>odny lasu ci<ch a="a"/>eń,</row>
-			<row important_over="false">Przecież wi<ch a="C"/>esz, jak upalna b<ch a="G"/>ywa letnia n<ch a="a"/>oc,</row>
-			<row important_over="false">Przecież wi<ch a="C"/>esz, że wędrowca l<ch a="G"/>os — to jest twój l<ch a="a"/>os.</row>
+			<row important_over="true">Przecież wi<ch a="C"/>esz, ż<ch a="G"/>e dla ciebie k<ch a="d"/>ażdy nowy dzi<ch a="a"/>eń,</row>
+			<row important_over="false">Przecież wi<ch a="C"/>esz, ż<ch a="G"/>e dla ciebie chł<ch a="d"/>odny lasu ci<ch a="a"/>eń,</row>
+			<row important_over="false">Przecież wi<ch a="C"/>esz, j<ch a="G"/>ak upalna b<ch a="d"/>ywa letnia n<ch a="a"/>oc,</row>
+			<row important_over="false">Przecież wi<ch a="C"/>esz, ż<ch a="G"/>e wędrowca l<ch a="d"/>os — to jest twój l<ch a="a"/>os.</row>
 		</block>
 		<block type="verse">
 			<row important_over="false">Lśn<ch a="a"/>i w oddali toń jeziora, sł<ch a="C"/>yszysz ptaków krzyk,</row>
-			<row important_over="false">T<ch a="G"/>u odpoczniesz dziś i nabi<ch a="E"/>erzesz si<ch a="a"/>ł.</row>
+			<row important_over="false">T<ch a="G"/>u odpoczniesz dziś i nabi<ch a="d"/>erzesz si<ch a="a"/>ł.</row>
 			<row important_over="false">A<ch a="a"/>le jutro znów wyruszysz n<ch a="C"/>a swój stary szlak,</row>
-			<row important_over="false">B<ch a="G"/>ędziesz dalej szedł, tam gdz<ch a="E"/>ie pędzi wi<ch a="a"/>atr.</row>
+			<row important_over="false">B<ch a="G"/>ędziesz dalej szedł, tam gdz<ch a="d"/>ie pędzi wi<ch a="a"/>atr.</row>
 		</block>
 		<blocklink blocknb="2"/>
 	</lyric>
@@ -41,8 +41,10 @@
 			<chords>chord positioning</chords>
 		</done>
 		<verificators>
-      <verificator>https://sylwekszweda.pl/www/php/showsong.php?id=1226</verificator>
-    </verificators>
+			<verificator>https://sylwekszweda.pl/www/php/showsong.php?id=1226</verificator>
+			<verificator>https://spiewnik.wywrota.pl/piosenki-harcerskie/wedrowiec</verificator>
+			<verificator>https://21wdw.staszic.waw.pl/media/song_books/2023_spiewnik_Norwegia.pdf</verificator>
+		</verificators>
 		<to_do/>
 	</status>
 </song>

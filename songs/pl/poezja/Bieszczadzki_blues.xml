@@ -5,39 +5,40 @@
 	<artist type="band">Wołosatki</artist>
 	<lyric>
 		<block type="verse">
-			<row important_over="true">Stary g<ch a="a"/>óral zapowiadał pi<ch a="G"/>ęć tygodni ekstra l<ch a="a"/>ampy,</row>
-			<row important_over="true">w telewizji to powtórzył jeden gość,</row>
-			<row important_over="true">więc chłop<ch a="C"/>aki swe plecaki spakow<ch a="G"/>ali i pogn<ch a="C"/>ali</row>
-			<row important_over="true">na bieszcz<ch a="C7"/>adzki rajd, bo mi<ch a="F"/>asta mieli d<ch a="d"/>ość.</row>
+			<row important_over="true">Stary <ch a="D"/>góral zapowiadał <ch a="D7"/>pięć ty<ch a="G"/>godni ekstra lampy,</row>
+			<row important_over="true">w tele<ch a="D"/>wizji to po<ch a="C"/>wtórzył jeden <ch a="H7"/>gość,</row>
+			<row important_over="true">więc chło<ch a="e"/>paki swe plecaki spako<ch a="A7"/>wali i pognali</row>
+			<row important_over="true">na bie<ch a="G"/>szczadzki rajd, bo <ch a="A7"/>miasta mieli <ch a="D"/>dość. <ch a="D7"/></row>
 		</block>
 		<block type="chorus">
-			<row important_over="true">To jest bieszcz<ch a="a"/>adzki bl<ch a="E"/>ues,</row>
-			<row important_over="true">śpiewany w deszczochr<ch a="a"/>onie,</row>
-			<row important_over="false">to jest bieszcz<ch a="a"/>adzki bl<ch a="E"/>ues,</row>
-			<row important_over="true">tak sm<ch a="C"/>utny jak kropel s<ch a="G"/>enny pl<ch a="C"/>usk.</row>
-			<row important_over="true">Ki<ch a="C7"/>edy słońce tw<ch a="A"/>arz pok<ch a="d"/>aże,</row>
-			<row important_over="false">to i bl<ch a="a"/>ues się nam rozmarzy,</row>
-			<row important_over="false">teraz sm<ch a="a"/>utny j<ch a="E"/>est,</row>
-			<row important_over="false">bo ci<ch a="a"/>ągle pada deszcz.</row>
+			<row important_over="true">To jest bie<ch a="G"/>szczadzki blues,</row>
+			<row important_over="true">śpiewany w deszczo<ch a="D"/>chronie, <ch a="D7"/></row>
+			<row important_over="false">to jest bie<ch a="G"/>szczadzki blues,</row>
+			<row important_over="false">tak smutny jak kro<ch a="D"/>pel senny plusk. <ch a="D7"/></row>
+			<row important_over="true">Kiedy <ch a="G"/>słońce twarz po<ch a="g"/>każe,</row>
+			<row important_over="true">to i <ch a="D"/>blues się nam roz<ch a="H7"/>marzy,</row>
+			<row important_over="true">teraz <ch a="e"/>smutny jest,</row>
+			<row important_over="true">bo <ch a="A7"/>ciągle pada <ch a="D"/>deszcz.</row>
 		</block>
 		<block type="verse">
-			<row important_over="false">W autob<ch a="a"/>usie w Lutowiskach śc<ch a="G"/>isk, że nie ma czym odd<ch a="a"/>ychać,</row>
-			<row important_over="false">jeszcze chwila i ruszymy znów na szlak.</row>
-			<row important_over="false">Połon<ch a="C"/>iny jak dziewczyny pozdrawi<ch a="G"/>ają i czek<ch a="C"/>ają,</row>
-			<row important_over="false">a tu sł<ch a="C7"/>ychać grzmot, lać zacz<ch a="F"/>yna, niech to szl<ch a="d"/>ag…</row>
+			<row important_over="false">W auto<ch a="D"/>busie w Lutowiskach <ch a="D7"/>ścisk, że <ch a="G"/>nie ma czym oddychać,</row>
+			<row important_over="false">jeszcze <ch a="D"/>chwila i ru<ch a="C"/>szymy znów na <ch a="H7"/>szlak.</row>
+			<row important_over="false">Poło<ch a="e"/>niny jak dziewczyny pozdra<ch a="A7"/>wiają i czekają,</row>
+			<row important_over="false">a tu <ch a="G"/>słychać grzmot, lać <ch a="A7"/>zaczyna, niech to <ch a="D"/>szlag… <ch a="D7"/></row>
 		</block>
 		<blocklink blocknb="2"/>
 		<block type="verse">
-			<row important_over="false">Żeby choci<ch a="a"/>aż kapuśniaczek, <ch a="G"/>albo jakaś zwykła mż<ch a="a"/>awka,</row>
-			<row important_over="false">a tu istny potop z nieba leje się.</row>
-			<row important_over="false">Rajdu szk<ch a="C"/>oda, w butach woda, czas się dł<ch a="G"/>uży, my w kał<ch a="C"/>uży,</row>
-			<row important_over="false">jak w schron<ch a="C7"/>isku, tak w namiocie w<ch a="F"/>odę rż<ch a="d"/>e.</row>
+			<row important_over="false">Żeby <ch a="D"/>chociaż kapuśniaczek <ch a="D7"/>albo <ch a="G"/>jakaś zwykła mżawka,</row>
+			<row important_over="false">a tu <ch a="D"/>istny potop <ch a="C"/>z nieba leje <ch a="H7"/>się.</row>
+			<row important_over="false">Rajdu <ch a="e"/>szkoda, w butach woda, czas się <ch a="A7"/>dłuży, my w kałuży,</row>
+			<row important_over="false">by nie zwa<ch a="G"/>riować, zaśpie<ch a="A7"/>wajmy <ch a="D"/>więc: <ch a="D7"/></row>
 		</block>
 		<blocklink blocknb="2"/>
 	</lyric>
 	<music metre="4/4">
 		<guitar barre="0"/>
-</music>
+	</music>
+	<album>Wołosatki... BIS</album>
 	<genre>Piosenka turystyczna</genre>
 	<status>
 		<done>
@@ -46,6 +47,7 @@
 			<chords>chord positioning</chords>
 		</done>
 		<verificators>
+			<verificator>https://www.wolosatki.pl/piosenki,repertuar-wlasny/56,Bieszczadzki_blues</verificator>
 			<verificator>https://spiewnik.wywrota.pl/wolosatki/bieszczadzki-blues</verificator>
 			<verificator>https://21wdw.staszic.waw.pl/media/song_books/2023_spiewnik_Norwegia.pdf</verificator>
 		</verificators>
