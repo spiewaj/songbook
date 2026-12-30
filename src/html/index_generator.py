@@ -283,7 +283,7 @@ def create_sitemap_xml(list_of_songs_meta, target_dir):
         if not songbook.hidden():
             songbook_yaml = f"songbooks/{songbook.id()}.songbook.yaml"
             songbook_lastmod = git_dates.get(songbook_yaml, now_iso)
-            for format in ["{}.epub", "songs_tex/{}_a5.pdf", "songs_tex/{}_a4.pdf"]:
+            for format in ["songs_tex/{}_a5.pdf", "songs_tex/{}_a4.pdf"]:
                 url = etree.SubElement(root, "url")
                 loc = etree.SubElement(url, "loc")
                 loc.text = os.path.join(base, format.format(songbook.id()))
