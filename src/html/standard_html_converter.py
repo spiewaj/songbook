@@ -241,7 +241,7 @@ class StandardHtmlConverter(SongConverter):
         root_html.attrib["lang"] = lang
         head = etree.SubElement(root_html, "head")
         etree.SubElement(head, "meta", attrib={"charset": "utf-8"})
-        etree.SubElement(head, "meta", attrib={"name": "viewport", "content": "width=device-width, initial-scale=0.8"})
+        etree.SubElement(head, "meta", attrib={"name": "viewport", "content": "width=device-width, initial-scale=1.0"})
         
         # SEO meta tags
         title_text = song.title
@@ -253,15 +253,41 @@ class StandardHtmlConverter(SongConverter):
         canonical_url = f"https://spiewaj.com/songs_html/{base_name}.html"
         etree.SubElement(head, "link", attrib={"rel": "canonical", "href": canonical_url})
 
+        # Extract plain lyrics for SEO (meta description + JSON-LD)
+        plain_lyrics = song.extract_plain_lyrics()
+        lyrics_snippet = ""
+        if plain_lyrics:
+            lines = [line.strip() for line in plain_lyrics.splitlines() if line.strip()]
+            if lines:
+                lyrics_snippet = " ".join(" / ".join(lines[:2]).split())
+
         # Rich page title and meta description
         if lang_code == 'pl':
             page_title = f"{title_text} - tekst i chwyty na gitarę | spiewaj.com"
-            meta_desc = f"Tekst i chwyty na gitarę do piosenki {title_text}. Zobacz pełny tekst, chwyty i diagramy akordów. Pobierz śpiewnik w formacie PDF lub EPUB (Kindle)."
+            if lyrics_snippet:
+                prefix = f"Tekst i chwyty na gitarę: {title_text}. „"
+                suffix = "” – PDF i EPUB (Kindle)."
+                max_snip = max(30, 158 - len(prefix) - len(suffix))
+                if len(lyrics_snippet) > max_snip:
+                    lyrics_snippet = lyrics_snippet[:max_snip].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
+                meta_desc = f"{prefix}{lyrics_snippet}{suffix}"
+            else:
+                meta_desc = f"Tekst i chwyty na gitarę do piosenki {title_text}. Zobacz pełny tekst, chwyty i diagramy akordów. Pobierz śpiewnik w formacie PDF lub EPUB (Kindle)."
         else:
             page_title = f"{title_text} - lyrics and chords | spiewaj.com"
-            meta_desc = f"Lyrics and guitar chords for {title_text}. View full lyrics, chords, and download PDF or EPUB songbook."
+            if lyrics_snippet:
+                prefix = f'Lyrics and guitar chords for {title_text}. "'
+                suffix = '" – PDF & EPUB.'
+                max_snip = max(30, 158 - len(prefix) - len(suffix))
+                if len(lyrics_snippet) > max_snip:
+                    lyrics_snippet = lyrics_snippet[:max_snip].rsplit(" ", 1)[0].rstrip(" ,;:-") + "…"
+                meta_desc = f"{prefix}{lyrics_snippet}{suffix}"
+            else:
+                meta_desc = f"Lyrics and guitar chords for {title_text}. View full lyrics, chords, and download PDF or EPUB songbook."
 
         etree.SubElement(head, "meta", attrib={"name": "description", "content": meta_desc})
+
+        og_image_url = "https://spiewaj.com/images/og-image.png"
 
         # Open Graph tags
         etree.SubElement(head, "meta", attrib={"property": "og:title", "content": page_title})
@@ -269,17 +295,16 @@ class StandardHtmlConverter(SongConverter):
         etree.SubElement(head, "meta", attrib={"property": "og:type", "content": "music.song"})
         etree.SubElement(head, "meta", attrib={"property": "og:url", "content": canonical_url})
         etree.SubElement(head, "meta", attrib={"property": "og:site_name", "content": "spiewaj.com"})
+        etree.SubElement(head, "meta", attrib={"property": "og:image", "content": og_image_url})
 
         # Twitter Card tags
-        etree.SubElement(head, "meta", attrib={"name": "twitter:card", "content": "summary"})
+        etree.SubElement(head, "meta", attrib={"name": "twitter:card", "content": "summary_large_image"})
         etree.SubElement(head, "meta", attrib={"name": "twitter:title", "content": page_title})
         etree.SubElement(head, "meta", attrib={"name": "twitter:description", "content": meta_desc})
+        etree.SubElement(head, "meta", attrib={"name": "twitter:image", "content": og_image_url})
 
         if song.artist:
             etree.SubElement(head, "meta", attrib={"name": "author", "content": song.artist})
-        
-        # Extract plain lyrics for SEO
-        plain_lyrics = song.extract_plain_lyrics()
         
         # JSON-LD structured data for rich snippets with Breadcrumbs and Lyrics
         script_ld = etree.SubElement(head, "script", attrib={"type": "application/ld+json"})
