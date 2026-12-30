@@ -71,6 +71,7 @@ jobs:
           unzip -o _generated/*.zip -d _site
           mv _generated/*.html _generated/*.css _generated/*.js _generated/*.json _generated/sitemap.xml _site/
           [ -f _generated/robots.txt ] && mv _generated/robots.txt _site/
+          [ -f _generated/favicon.ico ] && mv _generated/favicon.ico _site/
           [ -d _generated/images ] && cp -R _generated/images/* _site/images/
           [ -d _generated/songbooks ] && cp -R _generated/songbooks _site/
           mv _generated/*.pdf _site/songs_tex/

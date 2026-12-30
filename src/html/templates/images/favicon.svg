@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Rounded square forest-green badge -->
+  <rect width="512" height="512" rx="112" fill="#2e7d32"/>
+  <!-- Subtle inner circle for depth -->
+  <circle cx="256" cy="256" r="196" fill="#1b5e20" fill-opacity="0.30"/>
+  <!-- Diagonal 6-string acoustic guitar silhouette -->
+  <g transform="translate(256 256) rotate(43) scale(0.94) translate(-256 -256)">
+    <!-- Guitar body: classic acoustic figure-8 -->
+    <path d="M256,214
+             C212,214 184,240 184,274
+             C184,296 196,309 200,320
+             C203,328 196,336 183,351
+             C162,375 155,398 155,421
+             C155,465 196,494 256,494
+             C316,494 357,465 357,421
+             C357,398 350,375 329,351
+             C316,336 309,328 312,320
+             C316,309 328,296 328,274
+             C328,240 300,214 256,214 Z"
+          fill="#ffffff" transform="translate(0 -14)"/>
+    <!-- Neck -->
+    <rect x="241" y="54" width="30" height="162" rx="5" fill="#ffffff"/>
+    <!-- Headstock -->
+    <rect x="232" y="8" width="48" height="54" rx="10" fill="#ffffff"/>
+    <!-- 6 tuning pegs (3 per side) -->
+    <circle cx="225" cy="20" r="5.5" fill="#ffffff"/>
+    <circle cx="225" cy="35" r="5.5" fill="#ffffff"/>
+    <circle cx="225" cy="50" r="5.5" fill="#ffffff"/>
+    <circle cx="287" cy="20" r="5.5" fill="#ffffff"/>
+    <circle cx="287" cy="35" r="5.5" fill="#ffffff"/>
+    <circle cx="287" cy="50" r="5.5" fill="#ffffff"/>
+    <!-- Soundhole -->
+    <circle cx="256" cy="306" r="28" fill="#2e7d32"/>
+    <!-- Bridge -->
+    <rect x="220" y="380" width="72" height="15" rx="7.5" fill="#2e7d32"/>
+  </g>
+</svg>
