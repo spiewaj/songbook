@@ -423,9 +423,15 @@ def main():
 
     # Create symlink for robots.txt
     robots_path = os.path.join(target_dir, "robots.txt")
-    if os.path.exists(robots_path):
+    if os.path.exists(robots_path) or os.path.islink(robots_path):
         os.remove(robots_path)
     os.symlink(os.path.join(sb.repo_dir(), 'src', 'html', 'templates', "robots.txt"), robots_path)
+
+    # Create symlink for favicon.ico
+    favicon_path = os.path.join(target_dir, "favicon.ico")
+    if os.path.exists(favicon_path) or os.path.islink(favicon_path):
+        os.remove(favicon_path)
+    os.symlink(os.path.join(sb.repo_dir(), 'src', 'html', 'templates', "favicon.ico"), favicon_path)
 
     # Create symlinks for informational static pages
     for page in ["podrukowane.html", "o-nas.html", "kindle.html", "songbooks.html", "404.html"]:
